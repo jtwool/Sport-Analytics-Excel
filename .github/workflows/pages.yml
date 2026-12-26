@@ -1,0 +1,57 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/addin/assets _site/assets _site/pbp
+          cp docs/index.html docs/styles.css docs/manifest.xml _site/
+          touch _site/.nojekyll
+          cp docs/assets/* _site/assets/
+          cp Extensions/src/taskpane.html Extensions/src/taskpane.css Extensions/src/taskpane.js Extensions/src/player-projection.js Extensions/src/ratings.js _site/addin/
+          cp Extensions/assets/* _site/addin/assets/
+
+      - name: Download nflverse play-by-play files
+        run: |
+          set -euo pipefail
+          for year in $(seq 2010 2025); do
+            echo "Downloading play-by-play for ${year}"
+            curl -fsSL --retry 3 --retry-delay 2 \
+              -o "_site/pbp/play_by_play_${year}.csv.gz" \
+              "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_${year}.csv.gz"
+          done
+          ls -lh _site/pbp
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

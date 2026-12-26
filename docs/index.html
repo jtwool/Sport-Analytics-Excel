@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Install the Sport Analytics Excel Add-in</title>
+    <meta
+      name="description"
+      content="Download and sideload the Sport Analytics Excel add-in for the Wolohan textbook companion."
+    />
+    <link rel="icon" href="./assets/icon-32.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="top-bar" aria-hidden="true"></div>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <div>
+          <p class="chapter-banner">Excel Add-in</p>
+          <h1>Install Sport Analytics</h1>
+          <p class="byline">J. T. Wolohan</p>
+        </div>
+        <div class="hero-art">
+          <img src="./assets/logo-512.png" alt="Sport Analytics add-in logo" />
+          <p>Companion to Sport Analytics</p>
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          fill="#ffffff"
+          d="M0,48 C240,90 480,10 720,42 C960,74 1200,86 1440,36 L1440,90 L0,90 Z"
+        ></path>
+        <path
+          fill="#3d8f55"
+          d="M0,58 C260,18 500,86 760,50 C1020,14 1240,22 1440,54 L1440,90 L0,90 Z"
+          opacity="0.9"
+        ></path>
+        <path
+          fill="#ffffff"
+          d="M0,70 C280,40 520,92 780,64 C1040,36 1260,44 1440,68 L1440,90 L0,90 Z"
+        ></path>
+      </svg>
+    </header>
+
+    <main class="page">
+      <div class="running-header">
+        <span>Sport Analytics Excel Add-in</span>
+        <span>Install Guide</span>
+      </div>
+
+      <section class="objectives" aria-labelledby="objectives-heading">
+        <h2 class="objectives-label" id="objectives-heading">Learning Objectives</h2>
+        <p>After following this guide, students will be able to:</p>
+        <ul>
+          <li>Download the Sport Analytics add-in manifest from this site.</li>
+          <li>Sideload the add-in in Excel on Windows, Mac, or the web.</li>
+          <li>Open the Sport Analytics task pane and begin the chapter exercises.</li>
+          <li>Remove the add-in later if Excel needs to be reset.</li>
+        </ul>
+      </section>
+
+      <nav class="toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#prerequisites">Prerequisites</a></li>
+          <li><a href="#download">Download the manifest</a></li>
+          <li><a href="#windows">Sideload on Windows</a></li>
+          <li><a href="#mac">Sideload on Mac</a></li>
+          <li><a href="#web">Sideload in Excel on the web</a></li>
+          <li><a href="#open">Open the add-in</a></li>
+          <li><a href="#troubleshooting">Troubleshooting</a></li>
+          <li><a href="#remove">Remove the add-in</a></li>
+        </ol>
+      </nav>
+
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>
+          The Sport Analytics Excel add-in is the companion tool for the textbook exercises.
+          It loads game data, ratings, projections, and related tables into a workbook so you
+          can follow the examples in Excel.
+        </p>
+        <p>
+          This add-in is <strong>not available in the Microsoft Store</strong>. Excel will
+          not find it by searching the store catalog. You install it by
+          <strong>sideloading</strong>: download a small file called
+          <code>manifest.xml</code>, then tell Excel to load that file. After sideloading,
+          the add-in runs from this website. You do not need Node.js, npm, or a local server.
+        </p>
+        <div class="callout warning">
+          <p>
+            <strong class="label">Important</strong>
+          </p>
+          <p>
+            Excel also has an older Add-ins dialog with a list of checkboxes and a
+            <strong>Browse</strong> button. That dialog is for legacy <code>.xlam</code>
+            files. An XML manifest cannot be loaded there. Use the Office add-in steps on
+            this page instead.
+          </p>
+        </div>
+      </section>
+
+      <section id="prerequisites">
+        <h2>Prerequisites</h2>
+        <ul class="plain">
+          <li>Microsoft Excel from Microsoft 365. The desktop app is recommended.</li>
+          <li>A Microsoft account that is allowed to use custom Office add-ins.</li>
+          <li>Internet access while you install and while you use the add-in.</li>
+          <li>Permission to save a file to your computer.</li>
+        </ul>
+        <p>
+          School or workplace computers sometimes block custom add-ins. If the upload
+          command is missing, ask your instructor or IT office to allow sideloading.
+        </p>
+      </section>
+
+      <section id="download">
+        <h2>Download the manifest</h2>
+        <p>
+          The only file you need to keep is the manifest. Excel reads that file, then loads
+          the add-in from this site.
+        </p>
+        <div class="download-row">
+          <a class="button" href="./manifest.xml" download="manifest.xml">Download manifest.xml</a>
+          <a class="button secondary" href="./addin/taskpane.html">Preview the task pane</a>
+        </div>
+        <p class="caption">
+          <strong>Figure 1.</strong> Download the production manifest for GitHub Pages.
+          <span class="source">Save the file as manifest.xml. Do not rename it to .txt.</span>
+        </p>
+        <div class="callout">
+          <p>
+            <strong class="label">Keep this file</strong>
+          </p>
+          <p>
+            After the download finishes, remember where the file was saved. The usual
+            location is your Downloads folder. You will select this same
+            <code>manifest.xml</code> file in the Excel steps below.
+          </p>
+        </div>
+      </section>
+
+      <section class="platform" id="windows">
+        <h2>Sideload on Windows</h2>
+        <p>
+          These steps apply to Excel for Microsoft 365 on Windows. Menu names vary slightly
+          by Excel build, so two common paths are listed.
+        </p>
+        <h3>Path A: Home tab</h3>
+        <ol class="steps">
+          <li>Open Excel and create a blank workbook.</li>
+          <li>On the <strong>Home</strong> tab, select <strong>Add-ins</strong>.</li>
+          <li>Select <strong>Advanced</strong> or <strong>More Settings</strong> if you see that command.</li>
+          <li>Open the <strong>My Add-ins</strong> tab.</li>
+          <li>
+            Select <strong>Upload My Add-in</strong>. If you do not see it, select
+            <strong>Manage My Add-ins</strong> at the bottom of the dialog, then choose Upload.
+          </li>
+          <li>Browse to the downloaded <code>manifest.xml</code> file and select <strong>Upload</strong>.</li>
+        </ol>
+        <h3>Path B: Insert tab</h3>
+        <ol class="steps">
+          <li>Open Excel and create a blank workbook.</li>
+          <li>Select <strong>Insert</strong> → <strong>Get Add-ins</strong>, or <strong>Insert</strong> → <strong>Add-ins</strong> → <strong>Get Add-ins</strong>.</li>
+          <li>Open <strong>My Add-ins</strong>.</li>
+          <li>Select <strong>Upload My Add-in</strong> and choose <code>manifest.xml</code>.</li>
+        </ol>
+        <p>
+          When the upload succeeds, Excel adds a <strong>Sport Analytics</strong> group to
+          the ribbon.
+        </p>
+      </section>
+
+      <section class="platform" id="mac">
+        <h2>Sideload on Mac</h2>
+        <p>
+          On Mac, the most reliable method is to copy the manifest into Excel’s
+          <code>wef</code> folder. Quit Excel before you copy the file.
+        </p>
+        <ol class="steps">
+          <li>Download <code>manifest.xml</code> from this page.</li>
+          <li>Quit Excel completely. Use <strong>Excel → Quit Excel</strong>, not just closing the window.</li>
+          <li>Open Finder. Press <strong>Command + Shift + G</strong> to open Go to Folder.</li>
+          <li>Paste this path and press Return:</li>
+        </ol>
+        <code class="path-block">~/Library/Containers/com.microsoft.Excel/Data/Documents/wef</code>
+        <ol class="steps" start="5">
+          <li>If the <code>wef</code> folder does not exist, create a folder with that name.</li>
+          <li>Copy <code>manifest.xml</code> into the <code>wef</code> folder.</li>
+          <li>Open Excel and create a blank workbook.</li>
+          <li>On the <strong>Home</strong> tab, select <strong>Add-ins</strong>, then choose <strong>Sport Analytics</strong>.</li>
+        </ol>
+        <div class="callout">
+          <p>
+            <strong class="label">If your Mac Excel build shows Upload My Add-in</strong>
+          </p>
+          <p>
+            Some Microsoft 365 builds on Mac also offer
+            <strong>Insert → Add-ins → My Add-ins → Upload My Add-in</strong>.
+            If that command is present, you may use it instead of the <code>wef</code> folder.
+            If it is missing, use the folder method above.
+          </p>
+        </div>
+      </section>
+
+      <section class="platform" id="web">
+        <h2>Sideload in Excel on the web</h2>
+        <p>
+          Excel on the web can sideload the same manifest. This path is optional. Desktop
+          Excel is the recommended host for the textbook exercises.
+        </p>
+        <ol class="steps">
+          <li>Go to <a href="https://excel.cloud.microsoft/">Excel on the web</a> and sign in.</li>
+          <li>Create a new blank workbook.</li>
+          <li>Select <strong>Home → Add-ins</strong>, then <strong>More Settings</strong> or <strong>Advanced</strong>.</li>
+          <li>Select <strong>Upload My Add-in</strong>.</li>
+          <li>Choose the downloaded <code>manifest.xml</code> file and upload it.</li>
+        </ol>
+        <div class="callout warning">
+          <p>
+            <strong class="label">Personal Microsoft accounts</strong>
+          </p>
+          <p>
+            Some personal Microsoft accounts no longer show Upload My Add-in in Excel on
+            the web. If that command is missing, use desktop Excel on Windows or Mac.
+          </p>
+        </div>
+      </section>
+
+      <section id="open">
+        <h2>Open the add-in</h2>
+        <ol class="steps">
+          <li>Confirm that a <strong>Sport Analytics</strong> group appears on the ribbon.</li>
+          <li>Select <strong>Open Sport Analytics</strong>.</li>
+          <li>The task pane opens on the right side of the workbook.</li>
+          <li>Choose a tool such as Games, Datasets, Ratings, or Player Projections.</li>
+        </ol>
+        <p>
+          Keep Excel connected to the internet while you use the add-in. Data files are
+          downloaded when you request them.
+        </p>
+      </section>
+
+      <section id="troubleshooting">
+        <h2>Troubleshooting</h2>
+        <h3>The add-in does not appear after upload</h3>
+        <p>
+          Restart Excel, then look again under <strong>Home → Add-ins</strong>. On Mac,
+          confirm that <code>manifest.xml</code> is inside the <code>wef</code> folder and
+          that Excel was fully quit before the file was copied.
+        </p>
+        <h3>Upload My Add-in is missing</h3>
+        <p>
+          Your Microsoft 365 license or administrator may have disabled custom add-ins.
+          On Windows, also check <strong>File → Options → Trust Center → Trust Center
+          Settings → Trusted Add-in Catalogs</strong> only if your instructor gave you a
+          shared-folder catalog. For this course, the upload or Mac folder method is the
+          intended path.
+        </p>
+        <h3>Excel asks you to browse for an .xlam file</h3>
+        <p>
+          You opened the legacy Excel add-in dialog. Close it and use
+          <strong>Upload My Add-in</strong> or the Mac <code>wef</code> folder.
+        </p>
+        <h3>The task pane is blank</h3>
+        <p>
+          Confirm that you are online and that this site is reachable:
+          <a href="https://jtwool.github.io/Sport-Analytics-Excel/addin/taskpane.html"
+            >https://jtwool.github.io/Sport-Analytics-Excel/addin/taskpane.html</a
+          >. If a school network blocks GitHub Pages, try another network or ask IT to
+          allow <code>jtwool.github.io</code>.
+        </p>
+        <h3>Data download fails</h3>
+        <p>
+          The add-in reads public files from GitHub. Firewalls that block
+          <code>raw.githubusercontent.com</code>, <code>api.github.com</code>, or
+          <code>jtwool.github.io</code> will prevent imports.
+        </p>
+      </section>
+
+      <section id="remove">
+        <h2>Remove the add-in</h2>
+        <h3>Windows and Excel on the web</h3>
+        <ol class="steps">
+          <li>Open <strong>My Add-ins</strong>.</li>
+          <li>Find <strong>Sport Analytics</strong>.</li>
+          <li>Open the add-in’s menu and choose <strong>Remove</strong>.</li>
+        </ol>
+        <h3>Mac</h3>
+        <ol class="steps">
+          <li>Quit Excel.</li>
+          <li>Delete <code>manifest.xml</code> from the <code>wef</code> folder.</li>
+          <li>Open Excel again.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Sport Analytics by Wolohan and Wolohan</span>
+      <span>Sideload required</span>
+    </footer>
+  </body>
+</html>

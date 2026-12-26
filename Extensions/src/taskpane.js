@@ -2,7 +2,7 @@
 
 const DATA_URL =
   "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv";
-const PBP_URL_TEMPLATE = "https://localhost:3000/api/pbp/{season}";
+const LOCAL_PBP_URL_TEMPLATE = "https://localhost:3000/api/pbp/{season}";
 const MAX_RUNTIME_MS = 5 * 60 * 1000;
 const PBP_CONFIRM_WINDOW_MS = 15 * 1000;
 const DEFAULT_BUTTON_TEXT = "Get game data";
@@ -668,10 +668,7 @@ async function fetchAndFilterPlayByPlay(selectedSeasons, selectedGameIds, signal
     setStatus(`Downloading play-by-play for ${season}...`);
     let csvText;
     try {
-      csvText = await fetchPlayByPlayCsv(
-        PBP_URL_TEMPLATE.replace("{season}", String(season)),
-        signal
-      );
+      csvText = await fetchPlayByPlayCsv(getPlayByPlayUrl(season), signal);
     } catch (error) {
       warnings.push(`Season ${season}: ${error.message || "download failed"}`);
       continue;
@@ -690,6 +687,28 @@ async function fetchAndFilterPlayByPlay(selectedSeasons, selectedGameIds, signal
   return { rows: out, warnings };
 }
 
+function isLocalAddinHost() {
+  const host = String(window.location.hostname || "").toLowerCase();
+  const localHost = host === "localhost" || host === "127.0.0.1";
+  const hostedCopy = /\/addin\/taskpane\.html$/i.test(window.location.pathname);
+  return localHost && !hostedCopy;
+}
+
+function getPlayByPlayUrl(season) {
+  if (isLocalAddinHost()) {
+    return LOCAL_PBP_URL_TEMPLATE.replace("{season}", String(season));
+  }
+  return new URL(`../pbp/play_by_play_${season}.csv.gz`, window.location.href).href;
+}
+
+async function gunzipToText(buffer) {
+  if (typeof DecompressionStream === "undefined") {
+    throw new Error("this browser cannot decompress play-by-play files");
+  }
+  const stream = new Blob([buffer]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return new Response(stream).text();
+}
+
 async function fetchPlayByPlayCsv(url, signal) {
   const response = await fetch(url, { signal });
   if (!response.ok) {
@@ -698,7 +717,14 @@ async function fetchPlayByPlayCsv(url, signal) {
     }
     throw new Error(`could not download (${response.status})`);
   }
-  return response.text();
+
+  const buffer = await response.arrayBuffer();
+  const bytes = new Uint8Array(buffer);
+  const isGzip = bytes.length >= 2 && bytes[0] === 0x1f && bytes[1] === 0x8b;
+  if (isGzip) {
+    return gunzipToText(buffer);
+  }
+  return new TextDecoder("utf-8").decode(bytes);
 }
 
 function filterRows(rows, selectedSeasons, selectedTeams, includePostseason, allTeams) {

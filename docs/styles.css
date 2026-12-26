@@ -1,0 +1,364 @@
+:root {
+  --green-bar: #328048;
+  --green-deep: #21663e;
+  --green-heading: #1f6a3a;
+  --green-label: #1b5c34;
+  --mint: #ddedd1;
+  --mint-soft: #eef6e6;
+  --wave: #3d8f55;
+  --ink: #1a1a1a;
+  --muted: #4a4a4a;
+  --rule: #d5e4c8;
+  --paper: #ffffff;
+  --code-bg: #f4f8ef;
+  --warn-bg: #f7f1d8;
+  --warn-border: #c4a84a;
+  --max: 46rem;
+  --serif: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+a {
+  color: var(--green-deep);
+}
+
+a:hover {
+  color: var(--green-bar);
+}
+
+.top-bar {
+  height: 1.15rem;
+  background: var(--green-bar);
+}
+
+.hero {
+  background: var(--mint);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-inner {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 2.4rem 1.5rem 3.6rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(12rem, 0.85fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.chapter-banner {
+  display: inline-block;
+  background: var(--green-deep);
+  color: #fff;
+  font-family: var(--sans);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  padding: 0.45rem 1.6rem 0.45rem 1.1rem;
+  border-radius: 0 999px 999px 0;
+  margin: 0 0 1.15rem -1.5rem;
+}
+
+.hero h1 {
+  margin: 0;
+  color: var(--green-heading);
+  font-size: clamp(2.1rem, 5vw, 3.15rem);
+  line-height: 1.05;
+  font-weight: 700;
+}
+
+.hero .byline {
+  margin: 0.7rem 0 0;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.hero-art {
+  justify-self: end;
+  width: min(100%, 16rem);
+  text-align: center;
+}
+
+.hero-art img {
+  width: 9.5rem;
+  height: 9.5rem;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 18px rgba(33, 102, 62, 0.18));
+}
+
+.hero-art p {
+  margin: 0.75rem 0 0;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--green-deep);
+  font-weight: 600;
+}
+
+.wave {
+  display: block;
+  width: 100%;
+  height: 4.4rem;
+  margin-top: -1px;
+}
+
+.page {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0.4rem 1.4rem 4rem;
+}
+
+.running-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  color: var(--green-heading);
+  font-size: 0.92rem;
+  margin: 0.4rem 0 1.6rem;
+}
+
+.running-header span:last-child {
+  font-variant-numeric: tabular-nums;
+}
+
+.objectives-label {
+  display: inline-block;
+  background: var(--green-label);
+  color: #fff;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.28rem 0.7rem;
+  margin: 0 0 0.7rem;
+}
+
+.objectives p {
+  margin: 0 0 0.55rem;
+}
+
+.objectives ul {
+  list-style: none;
+  margin: 0 0 1.8rem;
+  padding: 0;
+}
+
+.objectives li {
+  position: relative;
+  padding: 0.18rem 0 0.18rem 1.35rem;
+}
+
+.objectives li::before {
+  content: "➢";
+  position: absolute;
+  left: 0;
+  color: var(--green-deep);
+}
+
+h2 {
+  color: var(--green-heading);
+  font-size: 1.55rem;
+  margin: 2.1rem 0 0.7rem;
+  line-height: 1.2;
+}
+
+h3 {
+  color: var(--green-heading);
+  font-size: 1.18rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+p {
+  margin: 0 0 0.9rem;
+}
+
+ol.steps,
+ul.plain {
+  margin: 0 0 1rem;
+  padding-left: 1.3rem;
+}
+
+ol.steps li,
+ul.plain li {
+  margin: 0.35rem 0;
+}
+
+.toc {
+  background: var(--mint-soft);
+  border-left: 4px solid var(--green-bar);
+  padding: 0.9rem 1rem 0.7rem;
+  margin: 0 0 1.6rem;
+}
+
+.toc h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.toc ol {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.toc a {
+  text-decoration: none;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+.callout {
+  background: var(--mint-soft);
+  border: 1px solid var(--rule);
+  border-left: 5px solid var(--green-bar);
+  padding: 0.85rem 1rem;
+  margin: 1rem 0 1.2rem;
+}
+
+.callout.warning {
+  background: var(--warn-bg);
+  border-color: #eadca0;
+  border-left-color: var(--warn-border);
+}
+
+.callout strong.label {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--green-deep);
+}
+
+.callout.warning strong.label {
+  color: #7a6414;
+}
+
+.callout p:last-child {
+  margin-bottom: 0;
+}
+
+.download-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 1rem 0 1.2rem;
+}
+
+.button {
+  display: inline-block;
+  background: var(--green-deep);
+  color: #fff !important;
+  text-decoration: none;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.65rem 1.05rem;
+  border-radius: 0.2rem;
+}
+
+.button:hover {
+  background: var(--green-bar);
+}
+
+.button.secondary {
+  background: transparent;
+  color: var(--green-deep) !important;
+  border: 1px solid var(--green-deep);
+}
+
+code,
+.path {
+  font-family: var(--mono);
+  font-size: 0.86em;
+  background: var(--code-bg);
+  padding: 0.08em 0.32em;
+  border-radius: 0.15rem;
+}
+
+.path-block {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.84rem;
+  background: var(--code-bg);
+  border: 1px solid var(--rule);
+  padding: 0.7rem 0.8rem;
+  overflow-x: auto;
+  margin: 0.6rem 0 1rem;
+}
+
+.caption {
+  margin: 0.2rem 0 1.1rem;
+  font-size: 0.92rem;
+}
+
+.caption strong {
+  color: var(--green-heading);
+}
+
+.caption .source {
+  display: block;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.platform {
+  border-top: 1px solid var(--rule);
+  padding-top: 0.3rem;
+}
+
+.footer {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 1.4rem 2.4rem;
+  color: var(--green-heading);
+  font-size: 0.9rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media (max-width: 760px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    padding-bottom: 2.8rem;
+  }
+
+  .hero-art {
+    justify-self: start;
+  }
+
+  .chapter-banner {
+    margin-left: -1.5rem;
+  }
+
+  .running-header,
+  .footer {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}

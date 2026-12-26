@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sport Analytics</title>
+    <link rel="stylesheet" href="./taskpane.css" />
+    <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <header class="app-header">
+        <button type="button" id="nav-back-btn" class="nav-back" hidden aria-label="Back to home">
+          ← Home
+        </button>
+        <h1 id="app-title">Sport Analytics</h1>
+        <p id="app-subtitle" class="app-subtitle">Extension for Wolohan Analytics with Excel</p>
+      </header>
+
+      <section id="tab-home" class="tab-panel active" role="region" aria-label="Home">
+        <h2 class="home-section-title">Get data</h2>
+        <div class="home-cards">
+          <button type="button" class="home-card" data-tab="tab-games">
+            <span class="home-card-title">Games</span>
+            <span class="home-card-desc">Season and team game data, optional play-by-play</span>
+          </button>
+          <button type="button" class="home-card" data-tab="tab-datasets">
+            <span class="home-card-title">Datasets</span>
+            <span class="home-card-desc">Import tables from the Sport-Analytics repository</span>
+          </button>
+        </div>
+
+        <h2 class="home-section-title">Analyze</h2>
+        <div class="home-cards">
+          <button type="button" class="home-card" data-tab="tab-bootstrap">
+            <span class="home-card-title">Bootstrap</span>
+            <span class="home-card-desc">Resampling, Cohen's d, and regression confidence intervals</span>
+          </button>
+          <button type="button" class="home-card" data-tab="tab-projection">
+            <span class="home-card-title">Player Projections</span>
+            <span class="home-card-desc">Similarity, Marcel, and bootstrap forecasts</span>
+          </button>
+          <button type="button" class="home-card" data-tab="tab-ratings">
+            <span class="home-card-title">Ratings</span>
+            <span class="home-card-desc">Elo and PageRank team ratings from game lists</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="tab-games" class="tab-panel" role="tabpanel" hidden>
+        <p class="description">
+          Select seasons, optionally filter by team, then click <strong>Get game data</strong> to create one worksheet with all matching rows.
+        </p>
+
+        <section class="panel">
+          <label class="field-label" for="season-select">Seasons (2010-2025)</label>
+          <select id="season-select" multiple size="8" aria-label="Select seasons"></select>
+        </section>
+
+        <section class="panel checkbox-row">
+          <input id="all-teams" type="checkbox" />
+          <label for="all-teams">All teams (one sheet, every game for selected seasons)</label>
+        </section>
+
+        <section class="panel">
+          <label class="field-label" for="team-select">Teams (city/team name)</label>
+          <select id="team-select" multiple size="10" aria-label="Select teams"></select>
+        </section>
+
+        <section class="panel checkbox-row">
+          <input id="include-postseason" type="checkbox" checked />
+          <label for="include-postseason">Include post-season</label>
+        </section>
+
+        <section class="panel checkbox-row">
+          <input id="get-play-by-play" type="checkbox" />
+          <label for="get-play-by-play">Get play-by-play</label>
+        </section>
+
+        <button id="get-data-btn" type="button">Get game data</button>
+
+        <section class="panel status-panel">
+          <div id="status" role="status" aria-live="polite">Ready.</div>
+        </section>
+      </section>
+
+      <section id="tab-datasets" class="tab-panel" role="tabpanel" hidden>
+        <p class="description">
+          Download a dataset from the
+          <a href="https://github.com/jtwool/Sport-Analytics" target="_blank" rel="noopener">Sport-Analytics</a>
+          repository into a new worksheet.
+        </p>
+
+        <section class="panel">
+          <label class="field-label" for="dataset-select">Dataset</label>
+          <select id="dataset-select" aria-label="Select a dataset">
+            <option value="">Loading datasets...</option>
+          </select>
+        </section>
+
+        <button id="download-dataset-btn" type="button" disabled>Download dataset</button>
+
+        <section class="panel status-panel">
+          <div id="dataset-status" role="status" aria-live="polite">Ready.</div>
+        </section>
+      </section>
+
+      <section id="tab-bootstrap" class="tab-panel" role="tabpanel" hidden>
+        <p class="description" id="bootstrap-description">
+          Bootstrap a single column, or Cohen's d from two columns. Draws <strong>N replicates</strong>
+          with replacement and summarizes the bootstrap distribution.
+        </p>
+
+        <section class="panel" id="bootstrap-classic-input-panel">
+          <label class="field-label" for="bootstrap-input-range" id="bootstrap-input1-label">Input range (single column)</label>
+          <div class="range-row">
+            <input id="bootstrap-input-range" type="text" placeholder="e.g. Sheet1!A2:A100" />
+            <button id="bootstrap-use-input-selection" type="button" class="secondary">Use selection</button>
+          </div>
+        </section>
+
+        <section class="panel" id="bootstrap-regression-panel" hidden>
+          <label class="field-label" for="bootstrap-y-range">Dependent variable (single column)</label>
+          <div class="range-row">
+            <input id="bootstrap-y-range" type="text" placeholder="e.g. Sheet1!A2:A100" />
+            <button id="bootstrap-use-y-selection" type="button" class="secondary">Use selection</button>
+          </div>
+        </section>
+
+        <section class="panel" id="bootstrap-regression-x-panel" hidden>
+          <label class="field-label" for="bootstrap-x-range">Independent variables (rectangular range)</label>
+          <div class="range-row">
+            <input id="bootstrap-x-range" type="text" placeholder="e.g. Sheet1!B2:D100" />
+            <button id="bootstrap-use-x-range" type="button" class="secondary">Use current range</button>
+          </div>
+          <span class="hint">Must align row-for-row with the dependent column. Categorical columns are auto-detected.</span>
+        </section>
+
+        <section class="panel" id="bootstrap-regression-type-panel" hidden>
+          <span class="field-label">Regression type</span>
+          <div class="toggle-group" role="group" aria-label="Regression type">
+            <button type="button" class="toggle-btn active" data-regression-type="linear" id="bootstrap-regression-linear">Linear</button>
+            <button type="button" class="toggle-btn" data-regression-type="logistic" id="bootstrap-regression-logistic">Logistic</button>
+          </div>
+        </section>
+
+        <section class="panel" id="bootstrap-sample2-panel" hidden>
+          <label class="field-label" for="bootstrap-input-range-2">Sample 2 (single column)</label>
+          <div class="range-row">
+            <input id="bootstrap-input-range-2" type="text" placeholder="e.g. Sheet1!B2:B100" />
+            <button id="bootstrap-use-sample2-selection" type="button" class="secondary">Use selection</button>
+          </div>
+        </section>
+
+        <section class="panel checkbox-row">
+          <input id="bootstrap-has-header" type="checkbox" checked />
+          <label for="bootstrap-has-header">First row of input is a header</label>
+        </section>
+
+        <section class="panel">
+          <label class="field-label" for="bootstrap-stat-type">Bootstrap statistic</label>
+          <select id="bootstrap-stat-type">
+            <option value="mean" selected>Mean</option>
+            <option value="se">Standard error</option>
+            <option value="cohens_d">Cohen's d</option>
+            <option value="percentile">Percentile</option>
+            <option value="regression">Regression</option>
+          </select>
+        </section>
+
+        <section class="panel" id="bootstrap-percentile-panel" hidden>
+          <label class="field-label" for="bootstrap-percentile">Percentile (0–100)</label>
+          <input id="bootstrap-percentile" type="number" min="0" max="100" step="any" value="50" />
+        </section>
+
+        <section class="panel">
+          <label class="field-label" for="bootstrap-n">N (number of bootstrap replicates)</label>
+          <input id="bootstrap-n" type="number" min="1" step="1" value="1000" />
+        </section>
+
+        <section class="panel">
+          <label class="field-label" for="bootstrap-seed">Seed</label>
+          <input id="bootstrap-seed" type="number" step="1" value="1927" />
+        </section>
+
+        <button id="bootstrap-run-btn" type="button">Run bootstrap</button>
+
+        <section class="panel results-panel" id="bootstrap-results" hidden>
+          <div class="results-title">Bootstrap results</div>
+          <table class="results-table">
+            <tbody>
+              <tr><th>Seed</th><td id="bs-out-seed"></td></tr>
+              <tr><th>N</th><td id="bs-out-replicates"></td></tr>
+              <tr><th>Min</th><td id="bs-out-min"></td></tr>
+              <tr><th>25%</th><td id="bs-out-p25"></td></tr>
+              <tr><th>Mean</th><td id="bs-out-mean"></td></tr>
+              <tr><th>Median</th><td id="bs-out-median"></td></tr>
+              <tr><th>75%</th><td id="bs-out-p75"></td></tr>
+              <tr><th>Max</th><td id="bs-out-max"></td></tr>
+              <tr><th>90% CI</th><td id="bs-out-ci90"></td></tr>
+              <tr><th>95% CI</th><td id="bs-out-ci95"></td></tr>
+              <tr><th>99% CI</th><td id="bs-out-ci99"></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="panel results-panel" id="bootstrap-regression-results" hidden>
+          <div class="results-title">Bootstrap regression results</div>
+          <table class="results-table regression-coeff-table">
+            <thead>
+              <tr>
+                <th>Term</th>
+                <th>Bootstrap mean</th>
+                <th>Bootstrap SE</th>
+              </tr>
+            </thead>
+            <tbody id="bootstrap-regression-coeffs"></tbody>
+          </table>
+          <div class="results-title regression-fit-title">Goodness of fit</div>
+          <table class="results-table regression-fit-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Bootstrap mean</th>
+                <th>Bootstrap SE</th>
+              </tr>
+            </thead>
+            <tbody id="bootstrap-regression-fit"></tbody>
+          </table>
+          <table class="results-table regression-meta-table">
+            <tbody id="bootstrap-regression-meta"></tbody>
+          </table>
+        </section>
+
+        <section class="panel diagnostics-panel" id="bootstrap-regression-diagnostics" hidden>
+          <div class="results-title">Diagnostics</div>
+          <ul class="diagnostics-list" id="bootstrap-regression-diagnostics-list"></ul>
+        </section>
+
+        <button id="bootstrap-export-btn" type="button" disabled>Export to sheet</button>
+
+        <section class="panel status-panel">
+          <div id="bootstrap-status" role="status" aria-live="polite">Ready.</div>
+        </section>
+      </section>
+
+      <section id="tab-projection" class="tab-panel" role="tabpanel" hidden>
+        <p class="description" id="projection-description">
+          Find the <strong>N</strong> most similar players (Euclidean distance) and report their stats plus an
+          unweighted average.
+        </p>
+
+        <section class="panel">
+          <label class="field-label" for="projection-input-range">Input range (player-season table)</label>
+          <div class="range-row">
+            <input id="projection-input-range" type="text" placeholder="e.g. Sheet1!A1:G500" />
+            <button id="projection-use-selection" type="button" class="secondary">Use selection</button>
+          </div>
+        </section>
+
+        <section class="panel checkbox-row">
+          <input id="projection-has-header" type="checkbox" checked />
+          <label for="projection-has-header">First row of input is a header</label>
+        </section>
+
+        <section class="panel">
+          <label class="field-label" for="projection-method">Projection method</label>
+          <select id="projection-method">
+            <option value="similarity" selected>Similarity</option>
+            <option value="marcel">Marcel</option>
+            <option value="bootstrap">Bootstrap Projection</option>
+          </select>
+        </section>
+
+        <section class="panel" id="projection-n-panel">
+          <label class="field-label" for="projection-n" id="projection-n-label">N (similar players)</label>
+          <input id="projection-n" type="number" min="1" step="1" value="10" />
+        </section>
+
+        <section class="panel" id="projection-distance-panel" hidden>
+          <label class="field-label" for="projection-distance">Distance</label>
+          <select id="projection-distance">
+            <option value="euclidean" selected>Euclidean</option>
+            <option value="cosine">Cosine</option>
+          </select>
+        </section>
+
+        <section class="panel" id="projection-marcel-panel" hidden>
+          <label class="field-label" for="projection-appearances-range">Appearances column</label>
+          <div class="range-row">
+            <input
+              id="projection-appearances-range"
+              type="text"
+              placeholder="e.g. Sheet1!D2:D500"
+              aria-label="Appearances column"
+            />
+            <button id="projection-use-appearances-selection" type="button" class="secondary">
+              Use selection
+            </button>
+          </div>
+          <span class="hint">Single column only. Must align row-for-row with the input range (PA, snaps, attempts, etc.).</span>
+        </section>
+
+        <section class="panel" id="projection-bootstrap-panel" hidden>
+          <label class="field-label" for="projection-bootstrap-n">N (bootstrap replicates)</label>
+          <input id="projection-bootstrap-n" type="number" min="1" step="1" value="1000" />
+        </section>
+
+        <section class="panel" id="projection-seed-panel" hidden>
+          <label class="field-label" for="projection-seed">Seed</label>
+          <input id="projection-seed" type="number" step="1" value="1927" />
+        </section>
+
+        <section class="panel" id="projection-preview-player-panel">
+          <label class="field-label" for="projection-preview-player" id="projection-preview-player-label"
+            >Player</label
+          >
+          <div class="range-row">
+            <input
+              id="projection-preview-player"
+              type="text"
+              placeholder="Player name"
+              aria-label="Player name"
+            />
+            <button id="projection-use-preview-selection" type="button" class="secondary">Use selection</button>
+          </div>
+          <span class="hint" id="projection-preview-player-hint"
+            >Required for Similarity. Enter a name or select a row in the input range.</span
+          >
+        </section>
+
+        <button id="projection-run-btn" type="button">Run projection</button>
+
+        <section class="panel results-panel" id="projection-preview" hidden>
+          <div class="results-title" id="projection-preview-title">Selected player forecast</div>
+          <div class="preview-table-wrap" id="projection-preview-long-wrap">
+            <table class="results-table">
+              <thead>
+                <tr id="projection-preview-long-head">
+                  <th>Stat</th>
+                  <th>Mean</th>
+                </tr>
+              </thead>
+              <tbody id="projection-preview-body"></tbody>
+            </table>
+          </div>
+          <div class="preview-table-wrap" id="projection-preview-wide-wrap" hidden>
+            <table class="results-table projection-wide-table">
+              <thead id="projection-preview-wide-head"></thead>
+              <tbody id="projection-preview-wide-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <button id="projection-export-btn" type="button" disabled>Export to sheet</button>
+
+        <section class="panel status-panel">
+          <div id="projection-status" role="status" aria-live="polite">Ready.</div>
+        </section>
+      </section>
+
+      <section id="tab-ratings" class="tab-panel" role="tabpanel" hidden>
+        <p class="description" id="ratings-description">
+          Compute team ratings from a game list. Home and away columns identify the two sides; use
+          score columns or an outcome column (<strong>1</strong> home win, <strong>-1</strong> away win,
+          <strong>0</strong> draw).
+        </p>
+
+        <section class="panel">
+          <label class="field-label" for="ratings-input-range">Input range (game list)</label>
+          <div class="range-row">
+            <input id="ratings-input-range" type="text" placeholder="e.g. Sheet1!A1:F500" />
+            <button id="ratings-use-selection" type="button" class="secondary">Use selection</button>
+          </div>
+        </section>
+
+        <section class="panel checkbox-row">
+          <input id="ratings-has-header" type="checkbox" checked />
+          <label for="ratings-has-header">First row of input is a header</label>
+        </section>
+
+        <section class="panel">
+          <label class="field-label" for="ratings-method">Rating method</label>
+          <select id="ratings-method">
+            <option value="elo" selected>Elo</option>
+            <option value="pagerank">PageRank</option>
+          </select>
+        </section>
+
+        <section class="panel" id="ratings-elo-panel">
+          <label class="field-label" for="ratings-k">K (Elo update factor)</label>
+          <input id="ratings-k" type="number" min="0" step="any" value="32" />
+        </section>
+
+        <section class="panel" id="ratings-pagerank-panel" hidden>
+          <label class="field-label" for="ratings-iterations">Iterations</label>
+          <input id="ratings-iterations" type="number" min="1" step="1" value="10" />
+        </section>
+
+        <section class="panel checkbox-row" id="ratings-margin-panel" hidden>
+          <input id="ratings-weight-margin" type="checkbox" />
+          <label for="ratings-weight-margin">Weight edges by score margin (point difference)</label>
+        </section>
+
+        <section class="panel">
+          <label class="field-label" for="ratings-start-range">Starting ratings (optional)</label>
+          <div class="range-row">
+            <input
+              id="ratings-start-range"
+              type="text"
+              placeholder="e.g. Sheet1!H1:I32 (entity, rating)"
+            />
+            <button id="ratings-use-start-selection" type="button" class="secondary">Use selection</button>
+          </div>
+          <span class="hint">Two columns: team name and starting rating. Uses the header checkbox above.</span>
+        </section>
+
+        <button id="ratings-run-btn" type="button">Run ratings</button>
+
+        <section class="panel results-panel" id="ratings-preview" hidden>
+          <div class="results-title">Top ratings</div>
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Entity</th>
+                <th>Rating</th>
+                <th>W</th>
+                <th>L</th>
+                <th>D</th>
+              </tr>
+            </thead>
+            <tbody id="ratings-preview-body"></tbody>
+          </table>
+          <p class="hint" id="ratings-preview-note" hidden></p>
+        </section>
+
+        <button id="ratings-export-rankings-btn" type="button" disabled>Export rankings</button>
+        <button id="ratings-export-history-btn" type="button" disabled>Export history</button>
+
+        <section class="panel status-panel">
+          <div id="ratings-status" role="status" aria-live="polite">Ready.</div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./player-projection.js"></script>
+    <script src="./ratings.js"></script>
+    <script src="./taskpane.js"></script>
+  </body>
+</html>

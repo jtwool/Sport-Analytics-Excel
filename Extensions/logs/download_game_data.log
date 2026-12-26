@@ -1,0 +1,1411 @@
+Waiting 15 minutes before starting game scraper (Mon Jun 15 13:30:07 EDT 2026)
+Starting game scraper (Mon Jun 15 13:45:07 EDT 2026)
+Starting game download for leagues=['nhl', 'epl', 'nba'], seasons=2010-2025
+Output root: /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics | request delay: 31s | approx minimum runtime: 1h 39m 12s
+EPL note: fbref.com is Cloudflare-protected; using football-data.co.uk CSVs with team-name normalization instead.
+[1/48] NHL 2010 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2010.csv (already exists)
+[2/48] EPL 2010 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2010.csv (already exists)
+[3/48] NBA 2010 (elapsed 0s, eta 0s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-october.html
+Network error: [Errno 61] Connection refused
+Starting game download for leagues=['nhl', 'epl', 'nba'], seasons=2010-2025
+Output root: /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics | request delay: 31s | approx minimum runtime: 1h 39m 12s
+EPL note: fbref.com is Cloudflare-protected; using football-data.co.uk CSVs with team-name normalization instead.
+[1/48] NHL 2010 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2010.csv (already exists)
+[2/48] NHL 2011 (elapsed 0s, eta 0s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2011_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2011.csv (0 games, 93 bytes)
+[3/48] NHL 2012 (elapsed 1m 12s, eta 18m 5s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2012_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2012.csv (0 games, 93 bytes)
+[4/48] NHL 2013 (elapsed 3m 5s, eta 34m 1s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2013_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2013.csv (0 games, 93 bytes)
+[5/48] NHL 2014 (elapsed 3m 36s, eta 31m 3s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2014_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2014.csv (0 games, 93 bytes)
+[6/48] NHL 2015 (elapsed 4m 7s, eta 28m 55s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2015_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2015.csv (0 games, 93 bytes)
+[7/48] NHL 2016 (elapsed 4m 39s, eta 27m 14s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2016_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2016.csv (0 games, 93 bytes)
+[8/48] NHL 2017 (elapsed 5m 10s, eta 25m 51s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2017_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2017.csv (0 games, 93 bytes)
+[9/48] NHL 2018 (elapsed 5m 41s, eta 24m 39s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2018_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2018.csv (0 games, 93 bytes)
+[10/48] NHL 2019 (elapsed 6m 12s, eta 23m 36s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2019_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2019.csv (0 games, 93 bytes)
+[11/48] NHL 2020 (elapsed 6m 43s, eta 22m 38s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2020_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2020.csv (0 games, 93 bytes)
+[12/48] NHL 2021 (elapsed 7m 14s, eta 21m 44s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2021_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2021.csv (0 games, 93 bytes)
+[13/48] NHL 2022 (elapsed 7m 46s, eta 20m 54s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2022_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2022.csv (0 games, 93 bytes)
+[14/48] NHL 2023 (elapsed 8m 17s, eta 20m 7s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2023.csv (already exists)
+[15/48] NHL 2024 (elapsed 8m 17s, eta 18m 14s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2024_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2024.csv (0 games, 93 bytes)
+[16/48] NHL 2025 (elapsed 8m 49s, eta 17m 38s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2025_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2025.csv (0 games, 93 bytes)
+[17/48] EPL 2010 (elapsed 9m 20s, eta 17m 1s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2010.csv (already exists)
+[18/48] EPL 2011 (elapsed 9m 20s, eta 15m 33s)
+Fetching https://www.football-data.co.uk/mmz4281/1011/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2011.csv (380 games, 28,485 bytes)
+[19/48] EPL 2012 (elapsed 9m 52s, eta 15m 3s)
+Fetching https://www.football-data.co.uk/mmz4281/1112/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2012.csv (380 games, 28,637 bytes)
+[20/48] EPL 2013 (elapsed 10m 23s, eta 14m 33s)
+Fetching https://www.football-data.co.uk/mmz4281/1213/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2013.csv (380 games, 27,801 bytes)
+[21/48] EPL 2014 (elapsed 10m 55s, eta 14m 2s)
+Fetching https://www.football-data.co.uk/mmz4281/1314/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2014.csv (380 games, 27,611 bytes)
+[22/48] EPL 2015 (elapsed 11m 27s, eta 13m 31s)
+Fetching https://www.football-data.co.uk/mmz4281/1415/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2015.csv (380 games, 27,991 bytes)
+[23/48] EPL 2016 (elapsed 11m 58s, eta 13m 1s)
+Fetching https://www.football-data.co.uk/mmz4281/1516/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2016.csv (380 games, 27,953 bytes)
+[24/48] EPL 2017 (elapsed 12m 30s, eta 12m 30s)
+Fetching https://www.football-data.co.uk/mmz4281/1617/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2017.csv (380 games, 27,573 bytes)
+[25/48] EPL 2018 (elapsed 13m 1s, eta 11m 59s)
+Fetching https://www.football-data.co.uk/mmz4281/1718/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2018.csv (380 games, 28,447 bytes)
+[26/48] EPL 2019 (elapsed 13m 33s, eta 11m 28s)
+Fetching https://www.football-data.co.uk/mmz4281/1819/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2019.csv (380 games, 28,409 bytes)
+[27/48] EPL 2020 (elapsed 14m 5s, eta 10m 57s)
+Fetching https://www.football-data.co.uk/mmz4281/1920/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2020.csv (380 games, 28,561 bytes)
+[28/48] EPL 2021 (elapsed 14m 36s, eta 10m 26s)
+Fetching https://www.football-data.co.uk/mmz4281/2021/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2021.csv (380 games, 28,713 bytes)
+[29/48] EPL 2022 (elapsed 15m 8s, eta 9m 55s)
+Fetching https://www.football-data.co.uk/mmz4281/2122/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2022.csv (380 games, 28,181 bytes)
+[30/48] EPL 2023 (elapsed 15m 40s, eta 9m 24s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2023.csv (already exists)
+[31/48] EPL 2024 (elapsed 15m 40s, eta 8m 35s)
+Fetching https://www.football-data.co.uk/mmz4281/2324/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2024.csv (380 games, 28,485 bytes)
+[32/48] EPL 2025 (elapsed 16m 11s, eta 8m 5s)
+Fetching https://www.football-data.co.uk/mmz4281/2425/E0.csv
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2025.csv (380 games, 28,637 bytes)
+[33/48] NBA 2010 (elapsed 16m 43s, eta 7m 36s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-october.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-november.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-december.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-january.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-february.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-march.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-april.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-may.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-june.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2010.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2010.csv (0 games, 93 bytes)
+[34/48] NBA 2011 (elapsed 21m 54s, eta 9m 1s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-october.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-november.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-december.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-january.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-february.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-march.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-april.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-may.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-june.html
+Waiting 31s before next request...
+Starting game download for leagues=['nhl', 'epl', 'nba'], seasons=2010-2025
+Output root: /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics | request delay: 31s | approx minimum runtime: 1h 39m 12s
+EPL note: fbref.com is Cloudflare-protected; using football-data.co.uk CSVs with team-name normalization instead.
+[1/48] NHL 2010 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2010.csv (already exists)
+[2/48] NHL 2011 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2011.csv (already exists)
+[3/48] NHL 2012 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2012.csv (already exists)
+[4/48] NHL 2013 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2013.csv (already exists)
+[5/48] NHL 2014 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2014.csv (already exists)
+[6/48] NHL 2015 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2015.csv (already exists)
+[7/48] NHL 2016 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2016.csv (already exists)
+[8/48] NHL 2017 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2017.csv (already exists)
+[9/48] NHL 2018 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2018.csv (already exists)
+[10/48] NHL 2019 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2019.csv (already exists)
+[11/48] NHL 2020 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2020.csv (already exists)
+[12/48] NHL 2021 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2021.csv (already exists)
+[13/48] NHL 2022 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2022.csv (already exists)
+[14/48] NHL 2023 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2023.csv (already exists)
+[15/48] NHL 2024 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2024.csv (already exists)
+[16/48] NHL 2025 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2025.csv (already exists)
+[17/48] EPL 2010 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2010.csv (already exists)
+[18/48] EPL 2011 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2011.csv (already exists)
+[19/48] EPL 2012 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2012.csv (already exists)
+[20/48] EPL 2013 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2013.csv (already exists)
+[21/48] EPL 2014 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2014.csv (already exists)
+[22/48] EPL 2015 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2015.csv (already exists)
+[23/48] EPL 2016 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2016.csv (already exists)
+[24/48] EPL 2017 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2017.csv (already exists)
+[25/48] EPL 2018 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2018.csv (already exists)
+[26/48] EPL 2019 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2019.csv (already exists)
+[27/48] EPL 2020 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2020.csv (already exists)
+[28/48] EPL 2021 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2021.csv (already exists)
+[29/48] EPL 2022 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2022.csv (already exists)
+[30/48] EPL 2023 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2023.csv (already exists)
+[31/48] EPL 2024 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2024.csv (already exists)
+[32/48] EPL 2025 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/epl/games/2025.csv (already exists)
+[33/48] NBA 2010 (elapsed 0s, eta 0s)
+Skipping /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2010.csv (already exists)
+[34/48] NBA 2011 (elapsed 0s, eta 0s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-october.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2011.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-november.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2011.csv (0 games, 93 bytes)
+[35/48] NBA 2012 (elapsed 27m 5s, eta 10m 3s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-october.html
+No page at https://www.basketball-reference.com/leagues/NBA_2012_games-october.html (404), skipping.
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-december.html
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-november.html
+No page at https://www.basketball-reference.com/leagues/NBA_2012_games-november.html (404), skipping.
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-january.html
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-april.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-march.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-may.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-april.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-june.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-may.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2011.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-june.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2011.csv (0 games, 93 bytes)
+[35/48] NBA 2012 (elapsed 5m 11s, eta 1m 55s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-october.html
+No page at https://www.basketball-reference.com/leagues/NBA_2012_games-october.html (404), skipping.
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2012.html
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-november.html
+No page at https://www.basketball-reference.com/leagues/NBA_2012_games-november.html (404), skipping.
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2012.csv (0 games, 93 bytes)
+[36/48] NBA 2013 (elapsed 32m 16s, eta 10m 45s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-october.html
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-december.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-november.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-january.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-april.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-march.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-may.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-april.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-june.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-may.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2012.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-june.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2012.csv (0 games, 93 bytes)
+[36/48] NBA 2013 (elapsed 10m 22s, eta 3m 27s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-october.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2013.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-november.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2013.csv (0 games, 93 bytes)
+[37/48] NBA 2014 (elapsed 37m 27s, eta 11m 8s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-october.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-december.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-november.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-january.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-april.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-march.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-may.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-april.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-june.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-may.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2013.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-june.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2013.csv (0 games, 93 bytes)
+[37/48] NBA 2014 (elapsed 15m 33s, eta 4m 37s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-october.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2014.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-november.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2014.csv (0 games, 93 bytes)
+[38/48] NBA 2015 (elapsed 42m 39s, eta 11m 13s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-october.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-december.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-november.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-january.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-april.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-march.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-may.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-april.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-june.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-may.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2014.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-june.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2014.csv (0 games, 93 bytes)
+[38/48] NBA 2015 (elapsed 20m 43s, eta 5m 27s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-october.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2015.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-november.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2015.csv (0 games, 93 bytes)
+[39/48] NBA 2016 (elapsed 47m 50s, eta 11m 2s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-october.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-december.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-november.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-january.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-april.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-march.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-may.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-april.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-june.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-may.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2015.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-june.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2015.csv (0 games, 93 bytes)
+[39/48] NBA 2016 (elapsed 25m 55s, eta 5m 58s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-october.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2016.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-november.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2016.csv (0 games, 93 bytes)
+[40/48] NBA 2017 (elapsed 53m 1s, eta 10m 36s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-october.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-december.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-november.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-january.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-april.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-march.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-may.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-april.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-june.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-may.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2016.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-june.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2016.csv (0 games, 93 bytes)
+[40/48] NBA 2017 (elapsed 31m 5s, eta 6m 13s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-october.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2017.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-november.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2017.csv (0 games, 93 bytes)
+[41/48] NBA 2018 (elapsed 58m 12s, eta 9m 56s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-october.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-december.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-november.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-january.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-april.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-march.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-may.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-april.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-june.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-may.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2017.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-june.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2017.csv (0 games, 93 bytes)
+[41/48] NBA 2018 (elapsed 36m 16s, eta 6m 11s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-october.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2018.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-november.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2018.csv (0 games, 93 bytes)
+[42/48] NBA 2019 (elapsed 1h 3m 23s, eta 9m 3s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-october.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-december.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-november.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-january.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-april.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-march.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-may.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-april.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-june.html
+Waiting 31s before next request...
+  april: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-may.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2018.html
+Waiting 31s before next request...
+  may: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-june.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2018.csv (0 games, 93 bytes)
+[42/48] NBA 2019 (elapsed 41m 27s, eta 5m 55s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-october.html
+Waiting 31s before next request...
+  june: 0 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2019.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-november.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2019.csv (0 games, 93 bytes)
+[43/48] NBA 2020 (elapsed 1h 8m 34s, eta 7m 58s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-october.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-december.html
+Waiting 31s before next request...
+  october: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-november.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-january.html
+Waiting 31s before next request...
+  november: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-december.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-february.html
+Waiting 31s before next request...
+  december: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-january.html
+Waiting 31s before next request...
+  february: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-march.html
+Waiting 31s before next request...
+  january: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-february.html
+Waiting 31s before next request...
+  march: 0 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-april.html
+Waiting 31s before next request...
+Starting game download for leagues=['nhl', 'nba'], seasons=2010-2025
+Output root: /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics | request delay: 31s | approx minimum runtime: 1h 30m 56s
+[1/32] NHL 2010 (elapsed 0s, eta 0s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2010_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2010.csv (1319 games, 163,346 bytes)
+[2/32] NHL 2011 (elapsed 31s, eta 7m 54s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2011_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2011.csv (1319 games, 163,177 bytes)
+[3/32] NHL 2012 (elapsed 1m 3s, eta 10m 10s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2012_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2012.csv (1316 games, 162,178 bytes)
+[4/32] NHL 2013 (elapsed 1m 34s, eta 11m 2s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2013_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2013.csv (806 games, 99,107 bytes)
+[5/32] NHL 2014 (elapsed 2m 5s, eta 11m 20s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2014_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2014.csv (1323 games, 162,948 bytes)
+[6/32] NHL 2015 (elapsed 2m 37s, eta 11m 22s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2015_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2015.csv (1319 games, 162,562 bytes)
+[7/32] NHL 2016 (elapsed 3m 8s, eta 11m 14s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2016_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2016.csv (1321 games, 162,796 bytes)
+[8/32] NHL 2017 (elapsed 3m 40s, eta 11m 1s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2017_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2017.csv (1317 games, 162,253 bytes)
+[9/32] NHL 2018 (elapsed 4m 11s, eta 10m 43s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2018_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2018.csv (1355 games, 167,834 bytes)
+[10/32] NHL 2019 (elapsed 4m 43s, eta 10m 23s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2019_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2019.csv (1358 games, 167,778 bytes)
+[11/32] NHL 2020 (elapsed 5m 14s, eta 10m 1s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2020_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2020.csv (1212 games, 150,034 bytes)
+[12/32] NHL 2021 (elapsed 5m 46s, eta 9m 37s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2021_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2021.csv (952 games, 117,847 bytes)
+[13/32] NHL 2022 (elapsed 6m 17s, eta 9m 11s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2022_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2022.csv (1401 games, 172,853 bytes)
+[14/32] NHL 2023 (elapsed 6m 49s, eta 8m 46s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2023_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2023.csv (1400 games, 172,633 bytes)
+[15/32] NHL 2024 (elapsed 7m 20s, eta 8m 19s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2024_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2024.csv (1400 games, 172,551 bytes)
+[16/32] NHL 2025 (elapsed 7m 52s, eta 7m 52s)
+Fetching https://www.hockey-reference.com/leagues/NHL_2025_games.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nhl/games/2025.csv (1398 games, 172,513 bytes)
+[17/32] NBA 2010 (elapsed 8m 23s, eta 7m 24s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-october.html
+Waiting 31s before next request...
+  october: 38 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-november.html
+Waiting 31s before next request...
+  november: 214 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-december.html
+Waiting 31s before next request...
+  december: 221 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-january.html
+Waiting 31s before next request...
+  january: 230 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-february.html
+Waiting 31s before next request...
+  february: 181 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-march.html
+Waiting 31s before next request...
+  march: 235 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-april.html
+Waiting 31s before next request...
+  april: 155 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-may.html
+Waiting 31s before next request...
+  may: 31 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-june.html
+Waiting 31s before next request...
+  june: 7 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2010.html
+Waiting 31s before next request...
+Traceback (most recent call last):
+  File "/Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/scripts/download_game_data.py", line 763, in <module>
+    main()
+  File "/Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/scripts/download_game_data.py", line 748, in main
+    written = download_all(
+              ^^^^^^^^^^^^^
+  File "/Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/scripts/download_game_data.py", line 674, in download_all
+    path = download_nba_season(season, html_cache, out_dir, skip_existing=skip_existing)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/scripts/download_game_data.py", line 609, in download_nba_season
+    games.extend(parse_nba_playoffs(playoffs_html, season))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/scripts/download_game_data.py", line 404, in parse_nba_playoffs
+    game_date = parse_nba_date(date_str)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/scripts/download_game_data.py", line 268, in parse_nba_date
+    raise ValueError(f"Unrecognized NBA date: {value!r}")
+ValueError: Unrecognized NBA date: 'Thu, June 3'
+Starting game download for leagues=['nba'], seasons=2010-2025
+Output root: /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics | request delay: 31s | approx minimum runtime: 1h 22m 40s
+[1/16] NBA 2010 (elapsed 0s, eta 0s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-october.html
+Waiting 31s before next request...
+  october: 38 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-november.html
+Waiting 31s before next request...
+  november: 214 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-december.html
+Waiting 31s before next request...
+  december: 221 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-january.html
+Waiting 31s before next request...
+  january: 230 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-february.html
+Waiting 31s before next request...
+  february: 181 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-march.html
+Waiting 31s before next request...
+  march: 235 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-april.html
+Waiting 31s before next request...
+  april: 155 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-may.html
+Waiting 31s before next request...
+  may: 31 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2010_games-june.html
+Waiting 31s before next request...
+  june: 7 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2010.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2010.csv (1394 games, 119,356 bytes)
+[2/16] NBA 2011 (elapsed 5m 11s, eta 36m 22s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-october.html
+Waiting 31s before next request...
+  october: 43 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-november.html
+Waiting 31s before next request...
+  november: 216 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-december.html
+Waiting 31s before next request...
+  december: 223 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-january.html
+Waiting 31s before next request...
+  january: 230 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-february.html
+Waiting 31s before next request...
+  february: 179 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-march.html
+Waiting 31s before next request...
+  march: 228 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-april.html
+Waiting 31s before next request...
+  april: 154 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-may.html
+Waiting 31s before next request...
+  may: 33 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2011_games-june.html
+Waiting 31s before next request...
+  june: 5 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2011.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2011.csv (1392 games, 119,305 bytes)
+[3/16] NBA 2012 (elapsed 10m 24s, eta 45m 4s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-october.html
+No page at https://www.basketball-reference.com/leagues/NBA_2012_games-october.html (404), skipping.
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-november.html
+No page at https://www.basketball-reference.com/leagues/NBA_2012_games-november.html (404), skipping.
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-december.html
+Waiting 31s before next request...
+  december: 56 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-january.html
+Waiting 31s before next request...
+  january: 258 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-february.html
+Waiting 31s before next request...
+  february: 209 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-march.html
+Waiting 31s before next request...
+  march: 253 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-april.html
+Waiting 31s before next request...
+  april: 225 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-may.html
+Waiting 31s before next request...
+  may: 60 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2012_games-june.html
+Waiting 31s before next request...
+  june: 13 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2012.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2012.csv (1158 games, 99,513 bytes)
+[4/16] NBA 2013 (elapsed 16m 46s, eta 50m 18s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-october.html
+Waiting 31s before next request...
+  october: 12 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-november.html
+Waiting 31s before next request...
+  november: 220 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-december.html
+Waiting 31s before next request...
+  december: 224 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-january.html
+Waiting 31s before next request...
+  january: 226 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-february.html
+Waiting 31s before next request...
+  february: 181 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-march.html
+Waiting 31s before next request...
+  march: 236 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-april.html
+Waiting 31s before next request...
+  april: 165 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-may.html
+Waiting 31s before next request...
+  may: 41 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2013_games-june.html
+Waiting 31s before next request...
+  june: 9 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2013.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2013.csv (1399 games, 119,721 bytes)
+[5/16] NBA 2014 (elapsed 21m 58s, eta 48m 20s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-october.html
+Waiting 31s before next request...
+  october: 19 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-november.html
+Waiting 31s before next request...
+  november: 228 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-december.html
+Waiting 31s before next request...
+  december: 219 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-january.html
+Waiting 31s before next request...
+  january: 228 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-february.html
+Waiting 31s before next request...
+  february: 177 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-march.html
+Waiting 31s before next request...
+  march: 237 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-april.html
+Waiting 31s before next request...
+  april: 161 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-may.html
+Waiting 31s before next request...
+  may: 45 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2014_games-june.html
+Waiting 31s before next request...
+  june: 5 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2014.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2014.csv (1408 games, 121,533 bytes)
+[6/16] NBA 2015 (elapsed 34m 12s, eta 57m 1s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-october.html
+Waiting 31s before next request...
+  october: 26 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-november.html
+Waiting 31s before next request...
+  november: 222 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-december.html
+Waiting 31s before next request...
+  december: 233 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-january.html
+Waiting 31s before next request...
+  january: 232 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-february.html
+Waiting 31s before next request...
+  february: 161 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-march.html
+Waiting 31s before next request...
+  march: 236 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-april.html
+Waiting 31s before next request...
+  april: 159 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-may.html
+Waiting 31s before next request...
+  may: 36 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2015_games-june.html
+Waiting 31s before next request...
+  june: 6 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2015.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2015.csv (1392 games, 120,100 bytes)
+[7/16] NBA 2016 (elapsed 48m 5s, eta 1h 1m 50s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-october.html
+Waiting 31s before next request...
+  october: 38 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-november.html
+Waiting 31s before next request...
+  november: 223 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-december.html
+Waiting 31s before next request...
+  december: 228 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-january.html
+Waiting 31s before next request...
+  january: 230 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-february.html
+Waiting 31s before next request...
+  february: 171 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-march.html
+Waiting 31s before next request...
+  march: 237 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-april.html
+Waiting 31s before next request...
+  april: 146 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-may.html
+Waiting 31s before next request...
+  may: 36 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2016_games-june.html
+Waiting 31s before next request...
+  june: 7 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2016.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2016.csv (1402 games, 121,496 bytes)
+[8/16] NBA 2017 (elapsed 53m 17s, eta 53m 17s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-october.html
+Waiting 31s before next request...
+  october: 45 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-november.html
+Waiting 31s before next request...
+  november: 229 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-december.html
+Waiting 31s before next request...
+  december: 232 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-january.html
+Waiting 31s before next request...
+  january: 223 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-february.html
+Waiting 31s before next request...
+  february: 165 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-march.html
+Waiting 31s before next request...
+  march: 241 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-april.html
+Waiting 31s before next request...
+  april: 140 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-may.html
+Waiting 31s before next request...
+  may: 29 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2017_games-june.html
+Waiting 31s before next request...
+  june: 5 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2017.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2017.csv (1388 games, 119,902 bytes)
+[9/16] NBA 2018 (elapsed 58m 29s, eta 45m 29s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-october.html
+Waiting 31s before next request...
+  october: 104 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-november.html
+Waiting 31s before next request...
+  november: 213 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-december.html
+Waiting 31s before next request...
+  december: 227 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-january.html
+Waiting 31s before next request...
+  january: 216 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-february.html
+Waiting 31s before next request...
+  february: 160 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-march.html
+Waiting 31s before next request...
+  march: 222 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-april.html
+Waiting 31s before next request...
+  april: 136 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-may.html
+Waiting 31s before next request...
+  may: 31 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2018_games-june.html
+Waiting 31s before next request...
+  june: 3 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2018.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2018.csv (1394 games, 120,738 bytes)
+[10/16] NBA 2019 (elapsed 1h 3m 41s, eta 38m 13s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-october.html
+Waiting 31s before next request...
+  october: 110 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-november.html
+Waiting 31s before next request...
+  november: 219 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-december.html
+Waiting 31s before next request...
+  december: 219 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-january.html
+Waiting 31s before next request...
+  january: 221 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-february.html
+Waiting 31s before next request...
+  february: 158 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-march.html
+Waiting 31s before next request...
+  march: 224 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-april.html
+Waiting 31s before next request...
+  april: 127 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-may.html
+Waiting 31s before next request...
+  may: 29 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2019_games-june.html
+Waiting 31s before next request...
+  june: 5 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2019.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2019.csv (1394 games, 120,970 bytes)
+[11/16] NBA 2020 (elapsed 1h 8m 53s, eta 31m 18s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-october.html
+Waiting 31s before next request...
+  october: 68 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-november.html
+Waiting 31s before next request...
+  november: 215 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-december.html
+Waiting 31s before next request...
+  december: 220 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-january.html
+Waiting 31s before next request...
+  january: 222 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-february.html
+Waiting 31s before next request...
+  february: 168 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-march.html
+Waiting 31s before next request...
+  march: 78 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-april.html
+No page at https://www.basketball-reference.com/leagues/NBA_2020_games-april.html (404), skipping.
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-may.html
+No page at https://www.basketball-reference.com/leagues/NBA_2020_games-may.html (404), skipping.
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2020_games-june.html
+No page at https://www.basketball-reference.com/leagues/NBA_2020_games-june.html (404), skipping.
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/playoffs/NBA_2020.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2020.csv (1054 games, 91,631 bytes)
+[12/16] NBA 2021 (elapsed 1h 14m 5s, eta 24m 41s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-october.html
+No page at https://www.basketball-reference.com/leagues/NBA_2021_games-october.html (404), skipping.
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-november.html
+No page at https://www.basketball-reference.com/leagues/NBA_2021_games-november.html (404), skipping.
+Waiting 31s before next request...
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-december.html
+Waiting 31s before next request...
+  december: 67 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-january.html
+Waiting 31s before next request...
+  january: 222 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-february.html
+Waiting 31s before next request...
+  february: 212 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-march.html
+Waiting 31s before next request...
+  march: 204 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-april.html
+Waiting 31s before next request...
+  april: 240 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-may.html
+Waiting 31s before next request...
+  may: 173 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2021_games-june.html
+Waiting 31s before next request...
+  june: 45 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2021.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2021.csv (1248 games, 107,991 bytes)
+[13/16] NBA 2022 (elapsed 1h 19m 17s, eta 18m 17s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-october.html
+Waiting 31s before next request...
+  october: 93 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-november.html
+Waiting 31s before next request...
+  november: 225 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-december.html
+Waiting 31s before next request...
+  december: 209 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-january.html
+Waiting 31s before next request...
+  january: 231 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-february.html
+Waiting 31s before next request...
+  february: 163 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-march.html
+Waiting 31s before next request...
+  march: 229 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-april.html
+Waiting 31s before next request...
+  april: 129 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-may.html
+Waiting 31s before next request...
+  may: 38 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2022_games-june.html
+Waiting 31s before next request...
+  june: 6 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2022.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2022.csv (1410 games, 121,842 bytes)
+[14/16] NBA 2023 (elapsed 1h 24m 58s, eta 12m 8s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-october.html
+Waiting 31s before next request...
+  october: 102 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-november.html
+Waiting 31s before next request...
+  november: 222 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-december.html
+Waiting 31s before next request...
+  december: 222 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-january.html
+Waiting 31s before next request...
+  january: 222 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-february.html
+Waiting 31s before next request...
+  february: 163 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-march.html
+Waiting 31s before next request...
+  march: 229 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-april.html
+Waiting 31s before next request...
+  april: 121 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-may.html
+Waiting 31s before next request...
+  may: 34 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2023_games-june.html
+Waiting 31s before next request...
+  june: 5 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2023.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2023.csv (1404 games, 121,437 bytes)
+[15/16] NBA 2024 (elapsed 1h 48m 49s, eta 7m 15s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-october.html
+Waiting 31s before next request...
+  october: 54 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-november.html
+Waiting 31s before next request...
+  november: 219 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-december.html
+Waiting 31s before next request...
+  december: 208 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-january.html
+Waiting 31s before next request...
+  january: 231 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-february.html
+Waiting 31s before next request...
+  february: 174 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-march.html
+Waiting 31s before next request...
+  march: 230 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-april.html
+Waiting 31s before next request...
+  april: 157 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-may.html
+Waiting 31s before next request...
+  may: 41 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2024_games-june.html
+Waiting 31s before next request...
+  june: 5 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2024.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2024.csv (1401 games, 121,535 bytes)
+[16/16] NBA 2025 (elapsed 1h 54m 1s, eta 0s)
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-october.html
+Waiting 31s before next request...
+  october: 71 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-november.html
+Waiting 31s before next request...
+  november: 222 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-december.html
+Waiting 31s before next request...
+  december: 192 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-january.html
+Waiting 31s before next request...
+  january: 227 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-february.html
+Waiting 31s before next request...
+  february: 176 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-march.html
+Waiting 31s before next request...
+  march: 238 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-april.html
+Waiting 31s before next request...
+  april: 149 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-may.html
+Waiting 31s before next request...
+  may: 39 games
+Fetching https://www.basketball-reference.com/leagues/NBA_2025_games-june.html
+Waiting 31s before next request...
+  june: 7 games
+Fetching https://www.basketball-reference.com/playoffs/NBA_2025.html
+Waiting 31s before next request...
+Wrote /Users/jtwolohan/Downloads/Projects/Sport-Analytics-2/data/Sport-Analytics/nba/games/2025.csv (1405 games, 122,255 bytes)
+Done. Wrote 16 file(s).

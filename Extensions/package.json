@@ -1,0 +1,15 @@
+{
+  "name": "nflverse-excel-addin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Excel Add-in to fetch hosted NFL game data",
+  "scripts": {
+    "start": "node server.js",
+    "test:ratings": "node test/ratings-smoke.test.js",
+    "validate-manifest": "npx office-addin-manifest validate manifest.xml"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "office-addin-dev-certs": "^1.13.4"
+  }
+}
